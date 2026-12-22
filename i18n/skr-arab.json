@@ -1,8 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"sectionanchors-button-label": "لنک"
+	"sectionanchors-button-label": "لنک",
+	"sectionanchors-desc": "سرخیاں نال رابطہ شامل کریندے",
+	"sectionanchors-button-tooltip": "ایں سرخی تے ویندے",
+	"sectionanchors-button-notification-text": "سرخی \"$1\" دا رابطہ کلپ بورڈ تے نقل تھی ڳیا"
 }
